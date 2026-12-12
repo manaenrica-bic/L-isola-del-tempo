@@ -1,0 +1,6 @@
+{
+  "name": "L'Avventura del Tempo",
+  "description": "Videogioco didattico interattivo per bambini di 6-8 anni sui giorni della settimana, mesi, stagioni e lettura dell'orologio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
